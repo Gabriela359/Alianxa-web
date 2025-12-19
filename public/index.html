@@ -48,7 +48,7 @@
               <img src="/iconos/instagram.png" alt="Instagram" />
             </a>
             <a
-              href="https://l.instagram.com/?u=https%3A%2F%2Fwa.me%2F573183181818%3Futm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnNFjolL_a3H6irWqGv-mwdwXTlaHQ2SBAaDlINRhqSCvkxjCD6_iY2Xe_KgA_aem_5Q0-Tt6xLvtGMPpVZzX-VQ&e=AT3YDeeg91w_iumbiNkrhxkPlzcUCphN0aXkFtPOwOCTp_rdV7RxX15ct_q05JGoMrqWInHEmCazupLUCiurOuI6fakHjd3NtZyZmFLsJw"
+              href="https://wa.link/n69h0a"
               target="_blank"
               aria-label="WhatsApp"
             >
@@ -72,14 +72,14 @@
               Protegemos, automatizamos y respaldamos hogares y empresas en
               Colombia con tecnología de vanguardia y soporte especializado.
             </p>
-            <button class="boton-cotizacion">
+            <a href="https://wa.link/n69h0a" target="_blank" class="boton-cotizacion">
               SOLICITAR COTIZACIÓN <i class="fas fa-arrow-right"></i>
-            </button>
+            </a>
           </div>
           <div class="home-video">
             <div class="video-container">
               <iframe
-                src=""
+                src="https://www.youtube.com/embed/tDxebWk2Nn0?si=S2_wg7XSb2fIQVoL"
                 title="YouTube video alianxa"
                 frameborder="0"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
@@ -202,13 +202,30 @@
           <div class="nosotros-video">
             <div class="mobile-video-container">
               <iframe
-                src=""
+                id="short-frame"
+                width="100%"
+                height="700"
+                src="https://www.youtube.com/embed/jclkcsSp6Pg?playsinline=1&rel=0&modestbranding=1"
                 title="Video Alianxa"
                 frameborder="0"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowfullscreen
-              >
-              </iframe>
+                style="
+                  border-radius: 16px;
+                  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+                  display: none; /* Oculto inicialmente */
+                "
+                onload="
+                  // Si se carga, lo mostramos
+                  this.style.display='block';
+                  document.getElementById('short-fallback').style.display='none';
+                "
+                onerror="
+                  // Si hay error, ocultamos iframe y mostramos fallback
+                  this.style.display='none';
+                  document.getElementById('short-fallback').style.display='block';
+                "
+              ></iframe>
             </div>
           </div>
 
@@ -735,11 +752,110 @@
         </div>
     </section>
 
-  
+    <section class="contacto" id="contacto">
+      <div class="header">
+        <h1>CONTÁCTANOS</h1>
+        <p>
+          <b>Confía en nosotros para proteger lo que más valoras y mantener tu espacio conectado y seguro en todo momento.</b>
+        </p>
+      </div>
+
+      <div class="grid">
+        <!-- Mapa y Ubicación -->
+        <div class="card">
+          <div class="mapa">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3952.077954673079!2d-72.50143372679777!3d7.886913105823428!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e66459fdbbaf25b%3A0x87179fe1861dff57!2sAlianxa%20Group!5e0!3m2!1ses-419!2sco!4v1766004879088!5m2!1ses-419!2sco"
+              width="100%" 
+              height="300" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+
+          <div class="info">
+            <div class="icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <h3>Nuestras Ubicaciones</h3>
+            <p><b>Sede Principal</b></p>
+            <p>Calle 11 # 0-42 Local 1</p>
+            <p><b>Sede Bulevar</b></p>
+            <p>C.C Gran bulevar local 225C</p>
+          </div>
+        </div>
+
+        <!-- Redes Sociales -->
+        <div class="card-redes">
+          <div class="social">
+            <!-- TikTok -->
+            <a href="https://www.tiktok.com/@alianxagroup?is_from_webapp=1&sender_device=pc" target="_blank" class="link">
+              <div class="icon tiktok">
+                <i class="fab fa-tiktok"></i>
+              </div>
+              <span>alianxagroup</span>
+            </a>
+
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/AlianxaGroup" target="_blank" class="link">
+              <div class="icon fb">
+                <i class="fab fa-facebook-f"></i>
+              </div>
+              <span>Alianxa Group</span>
+            </a>
+
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/alianxa/" target="_blank" class="link">
+              <div class="icon ig">
+                <i class="fab fa-instagram"></i>
+              </div>
+              <span>Alianxa</span>
+            </a>
+
+            <!-- WhatsApp -->
+            <a href="https://wa.link/n69h0a" target="_blank" class="link">
+              <div class="icon wa">
+                <i class="fab fa-whatsapp"></i>
+              </div>
+              <span>318 318 1818</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <h2>PROTEGE Y POTENCIA TU NEGOCIO <br> HOY MISMO</h2>
+        <p class="footer-subtitle">
+          Cotiza con Alianxa y obtén soluciones confiables desde el primer día. Más de 500 clientes ya confían en nosotros.
+        </p>
+
+        <img src="/iconos/iconAlianxa1.png" alt="Alianxa Group" class="footer-logo">
+
+        <p class="footer-email">contacto@alianxa.si</p>
+
+        <div class="footer-social">
+          <a href="" target="_blank" class="footer-link">Tik Tok</a>
+          <span class="separator">|</span>
+          <a href="" target="_blank" class="footer-link">Facebook</a>
+          <span class="separator">|</span>
+          <a href="" target="_blank" class="footer-link">Instagram</a>
+          <span class="separator">|</span>
+          <a href="https://wa.link/n69h0a" target="_blank" class="footer-link">Whatsapp</a>
+        </div>
+
+        <p class="footer-copyright">
+          2025 Alianxa Group. Todos los derechos reservados.
+        </p>
+      </div>
+    </footer>
 
     <!-- Boton wpp flotante -->
     <a
-      href="https://l.instagram.com/?u=https%3A%2F%2Fwa.me%2F573183181818%3Futm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnNFjolL_a3H6irWqGv-mwdwXTlaHQ2SBAaDlINRhqSCvkxjCD6_iY2Xe_KgA_aem_5Q0-Tt6xLvtGMPpVZzX-VQ&e=AT3YDeeg91w_iumbiNkrhxkPlzcUCphN0aXkFtPOwOCTp_rdV7RxX15ct_q05JGoMrqWInHEmCazupLUCiurOuI6fakHjd3NtZyZmFLsJw"
+      href="https://wa.link/n69h0a"
       class="whatsapp-float"
       target="_blank"
       aria-label="WhatsApp"
