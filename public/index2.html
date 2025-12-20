@@ -3,20 +3,75 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog Moderno</title>
+    <title>Blogs de Alianxa</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        
-    </style>
+    <link rel="stylesheet" href="/public/styless2.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
 </head>
 <body class="bg-gray-50">
     <!-- Header -->
-    <header class="bg-gradient-to-r from-blue-600 to-cyan-500 text-white py-6 shadow-lg">
-        <div class="container mx-auto px-4">
-            <h1 class="text-4xl font-bold text-center">Blog Tecnológico</h1>
-            <p class="text-center mt-2 text-blue-100">Innovación y tecnología al alcance de todos</p>
-        </div>
+    <header id="navbar">
+      <div class="container">
+        <nav>
+          <div class="logo">
+            <img src="/iconos/iconAlianxa1.png" alt="Alianxa Logo" />
+          </div>
+          <ul class="nav-menu">
+            <li><a href="index.html#inicio">Inicio</a></li>
+            <li><a href="index.html#nosotros">Nosotros</a></li>
+            <li><a href="index.html#servicios">Servicios</a></li>
+            <li><a href="index.html#contacto">Contacto</a></li>
+            <li><a href="index2.html">Blogs</a></li>
+          </ul>
+          <!-- REDES SOCIALES -->
+          <div class="social-icons">
+            <a
+              href="https://www.tiktok.com/@alianxagroup?is_from_webapp=1&sender_device=pc"
+              target="_blank"
+              aria-label="TikTok"
+            >
+              <img src="/iconos/tik-tok.svg" alt="TikTok" />
+            </a>
+            <a
+              href="https://www.facebook.com/AlianxaGroup"
+              target="_blank"
+              aria-label="Facebook"
+            >
+              <img src="/iconos/facebook.png" alt="Facebook" />
+            </a>
+            <a
+              href="https://www.instagram.com/alianxa/"
+              target="_blank"
+              aria-label="Instagram"
+            >
+              <img src="/iconos/instagram.png" alt="Instagram" />
+            </a>
+            <a
+              href="https://wa.link/n69h0a"
+              target="_blank"
+              aria-label="WhatsApp"
+            >
+              <img src="/iconos/whatsapp.png" alt="WhatsApp" />
+            </a>
+          </div>
+          <button class="mobile-menu-toggle" aria-label="Toggle menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </nav>
+      </div>
     </header>
+
+    <!-- Blog Header Section -->
+    <div class="blog-header">
+        <div class="container">
+            <h1>Blog Tecnológico</h1>
+            <p>Innovación y tecnología al alcance de todos</p>
+        </div>
+    </div>
+
 
     <!-- Blog Grid Section -->
     <main class="container mx-auto px-4 py-12">
@@ -29,20 +84,18 @@
             <!-- Blog Card 1 -->
             <article class="blog-card bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer" onclick="openModal(1)">
                 <div class="relative h-56 overflow-hidden">
-                    <img src="/placeholder.svg?height=224&width=400" 
+                    <img src="/blogs/blog1.jpeg" 
                          alt="EcoFlow River 2 Pro" 
                          class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
                     <div class="absolute inset-0 gradient-overlay"></div>
-                    <span class="absolute top-4 right-4 bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Tecnología</span>
+                    <!--<span class="absolute top-4 right-4 bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Tecnología</span>-->
                 </div>
                 <div class="p-6">
                     <div class="flex items-center text-sm text-gray-500 mb-3">
                         <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
                             <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path>
                         </svg>
-                        <span>14 de noviembre, 2025</span>
-                        <span class="mx-2">•</span>
-                        <span>5 min lectura</span>
+                        <span>15 de noviembre, 2025</span>
                     </div>
                     <h3 class="text-xl font-bold text-gray-800 mb-2 hover:text-blue-600 transition-colors">
                         EcoFlow vs. plantas eléctricas tradicionales
@@ -50,24 +103,25 @@
                     <p class="text-gray-600 mb-4 line-clamp-3">
                         La comparación definitiva entre las modernas estaciones de energía portátiles y los generadores convencionales...
                     </p>
-                    <div class="flex items-center justify-between">
+                     <div class="flex items-center justify-between">
                         <div class="flex items-center">
-                            <div class="w-8 h-8 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-full flex items-center justify-center text-white font-semibold text-sm">A</div>
+                            <div class="w-8 h-8 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-full flex items-center justify-center text-white font-semibold text-sm">
+                                <img src="/iconos/iconAlianxa1.png" alt="Logo" class="w-6 h-6 object-contain rounded-full">
+                            </div>
                             <span class="ml-2 text-sm text-gray-700 font-medium">Alianxa Group</span>
                         </div>
                         <span class="text-blue-600 font-semibold text-sm hover:underline">Leer más →</span>
                     </div>
-                </div>
             </article>
 
             <!-- Blog Card 2 -->
             <article class="blog-card bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer" onclick="openModal(2)">
                 <div class="relative h-56 overflow-hidden">
-                    <img src="/placeholder.svg?height=224&width=400" 
-                         alt="EcoFlow uses" 
+                    <img src="/blogs/blog2.jpeg" 
+                         alt="EcoFlow" 
                          class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
                     <div class="absolute inset-0 gradient-overlay"></div>
-                    <span class="absolute top-4 right-4 bg-green-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Guía</span>
+                    <!--<span class="absolute top-4 right-4 bg-green-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Tecnología</span>-->
                 </div>
                 <div class="p-6">
                     <div class="flex items-center text-sm text-gray-500 mb-3">
@@ -75,18 +129,18 @@
                             <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path>
                         </svg>
                         <span>14 de noviembre, 2025</span>
-                        <span class="mx-2">•</span>
-                        <span>8 min lectura</span>
                     </div>
                     <h3 class="text-xl font-bold text-gray-800 mb-2 hover:text-blue-600 transition-colors">
-                        ¿Para qué sirve una EcoFlow? 10 usos reales
+                        ¿Para qué sirve una EcoFlow? 10 usos reales que te facilitan la vida en Cúcuta
                     </h3>
                     <p class="text-gray-600 mb-4 line-clamp-3">
-                        Descubre todas las aplicaciones prácticas que facilitan tu vida diaria con una estación de energía portátil...
+                        Las estaciones EcoFlow no son solo para emergencias. Hoy son equipos de uso diario que mejoran la productividad...
                     </p>
                     <div class="flex items-center justify-between">
                         <div class="flex items-center">
-                            <div class="w-8 h-8 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-full flex items-center justify-center text-white font-semibold text-sm">A</div>
+                            <div class="w-8 h-8 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-full flex items-center justify-center text-white font-semibold text-sm">
+                                <img src="/iconos/iconAlianxa1.png" alt="Logo" class="w-6 h-6 object-contain rounded-full">
+                            </div>
                             <span class="ml-2 text-sm text-gray-700 font-medium">Alianxa Group</span>
                         </div>
                         <span class="text-blue-600 font-semibold text-sm hover:underline">Leer más →</span>
@@ -97,11 +151,11 @@
             <!-- Blog Card 3 -->
             <article class="blog-card bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer" onclick="openModal(3)">
                 <div class="relative h-56 overflow-hidden">
-                    <img src="/placeholder.svg?height=224&width=400" 
-                         alt="Energía Solar" 
+                    <img src="/blogs/blog3.jpeg" 
+                         alt="EcoFlow" 
                          class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
                     <div class="absolute inset-0 gradient-overlay"></div>
-                    <span class="absolute top-4 right-4 bg-yellow-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Energía</span>
+                    <!--<span class="absolute top-4 right-4 bg-yellow-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Energía</span>-->
                 </div>
                 <div class="p-6">
                     <div class="flex items-center text-sm text-gray-500 mb-3">
@@ -109,120 +163,18 @@
                             <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path>
                         </svg>
                         <span>13 de noviembre, 2025</span>
-                        <span class="mx-2">•</span>
-                        <span>6 min lectura</span>
                     </div>
                     <h3 class="text-xl font-bold text-gray-800 mb-2 hover:text-blue-600 transition-colors">
-                        La evolución de la energía solar portátil
+                        EcoFlow: la evolución de la energía portátil y por qué es la marca líder en Colombia
                     </h3>
                     <p class="text-gray-600 mb-4 line-clamp-3">
-                        Cómo la tecnología solar ha revolucionado la manera en que obtenemos energía en cualquier lugar...
+                        La demanda por soluciones de energía portátil ha crecido en todo el mundo, y EcoFlow se ha posicionado...
                     </p>
                     <div class="flex items-center justify-between">
                         <div class="flex items-center">
-                            <div class="w-8 h-8 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-full flex items-center justify-center text-white font-semibold text-sm">A</div>
-                            <span class="ml-2 text-sm text-gray-700 font-medium">Alianxa Group</span>
-                        </div>
-                        <span class="text-blue-600 font-semibold text-sm hover:underline">Leer más →</span>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Blog Card 4 -->
-            <article class="blog-card bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer" onclick="openModal(4)">
-                <div class="relative h-56 overflow-hidden">
-                    <img src="/placeholder.svg?height=224&width=400" 
-                         alt="Respaldo de energía" 
-                         class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
-                    <div class="absolute inset-0 gradient-overlay"></div>
-                    <span class="absolute top-4 right-4 bg-purple-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Hogar</span>
-                </div>
-                <div class="p-6">
-                    <div class="flex items-center text-sm text-gray-500 mb-3">
-                        <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
-                            <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path>
-                        </svg>
-                        <span>12 de noviembre, 2025</span>
-                        <span class="mx-2">•</span>
-                        <span>7 min lectura</span>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-800 mb-2 hover:text-blue-600 transition-colors">
-                        Sistemas de respaldo: protege tu hogar
-                    </h3>
-                    <p class="text-gray-600 mb-4 line-clamp-3">
-                        Las mejores soluciones para mantener tu hogar operativo durante cortes de electricidad inesperados...
-                    </p>
-                    <div class="flex items-center justify-between">
-                        <div class="flex items-center">
-                            <div class="w-8 h-8 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-full flex items-center justify-center text-white font-semibold text-sm">A</div>
-                            <span class="ml-2 text-sm text-gray-700 font-medium">Alianxa Group</span>
-                        </div>
-                        <span class="text-blue-600 font-semibold text-sm hover:underline">Leer más →</span>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Blog Card 5 -->
-            <article class="blog-card bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer" onclick="openModal(5)">
-                <div class="relative h-56 overflow-hidden">
-                    <img src="/placeholder.svg?height=224&width=400" 
-                         alt="Camping" 
-                         class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
-                    <div class="absolute inset-0 gradient-overlay"></div>
-                    <span class="absolute top-4 right-4 bg-orange-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Aventura</span>
-                </div>
-                <div class="p-6">
-                    <div class="flex items-center text-sm text-gray-500 mb-3">
-                        <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
-                            <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path>
-                        </svg>
-                        <span>11 de noviembre, 2025</span>
-                        <span class="mx-2">•</span>
-                        <span>5 min lectura</span>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-800 mb-2 hover:text-blue-600 transition-colors">
-                        Energía para tus aventuras al aire libre
-                    </h3>
-                    <p class="text-gray-600 mb-4 line-clamp-3">
-                        Todo lo que necesitas saber para mantener tus dispositivos cargados en tus viajes y campamentos...
-                    </p>
-                    <div class="flex items-center justify-between">
-                        <div class="flex items-center">
-                            <div class="w-8 h-8 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-full flex items-center justify-center text-white font-semibold text-sm">A</div>
-                            <span class="ml-2 text-sm text-gray-700 font-medium">Alianxa Group</span>
-                        </div>
-                        <span class="text-blue-600 font-semibold text-sm hover:underline">Leer más →</span>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Blog Card 6 -->
-            <article class="blog-card bg-white rounded-xl shadow-lg overflow-hidden cursor-pointer" onclick="openModal(6)">
-                <div class="relative h-56 overflow-hidden">
-                    <img src="/placeholder.svg?height=224&width=400" 
-                         alt="Sostenibilidad" 
-                         class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
-                    <div class="absolute inset-0 gradient-overlay"></div>
-                    <span class="absolute top-4 right-4 bg-teal-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Sostenibilidad</span>
-                </div>
-                <div class="p-6">
-                    <div class="flex items-center text-sm text-gray-500 mb-3">
-                        <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
-                            <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path>
-                        </svg>
-                        <span>10 de noviembre, 2025</span>
-                        <span class="mx-2">•</span>
-                        <span>9 min lectura</span>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-800 mb-2 hover:text-blue-600 transition-colors">
-                        El futuro de la energía limpia y portátil
-                    </h3>
-                    <p class="text-gray-600 mb-4 line-clamp-3">
-                        Exploramos las tendencias y tecnologías que están transformando el sector de la energía renovable...
-                    </p>
-                    <div class="flex items-center justify-between">
-                        <div class="flex items-center">
-                            <div class="w-8 h-8 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-full flex items-center justify-center text-white font-semibold text-sm">A</div>
+                            <div class="w-8 h-8 bg-gradient-to-r from-blue-600 to-cyan-500 rounded-full flex items-center justify-center text-white font-semibold text-sm">
+                                <img src="/iconos/iconAlianxa1.png" alt="Logo" class="w-6 h-6 object-contain rounded-full">
+                            </div>
                             <span class="ml-2 text-sm text-gray-700 font-medium">Alianxa Group</span>
                         </div>
                         <span class="text-blue-600 font-semibold text-sm hover:underline">Leer más →</span>
@@ -257,256 +209,6 @@
         </div>
     </div>
 
-    <script>
-        const blogData = {
-            1: {
-                title: "EcoFlow vs. plantas eléctricas tradicionales",
-                date: "14 de noviembre, 2025",
-                author: "Alianxa Group",
-                image: "/placeholder.svg?height=400&width=800",
-                content: `
-                    <h3 class="text-2xl font-bold mb-4">La comparación definitiva</h3>
-                    <p class="mb-4">Aunque las plantas eléctricas han sido por años la opción más común, EcoFlow llegó para ofrecer una alternativa moderna, silenciosa y eficiente. Esta es la comparación real basada en uso cotidiano.</p>
-                    
-                    <h4 class="text-xl font-bold mt-6 mb-3">🔇 Ruido</h4>
-                    <ul class="list-disc pl-6 mb-4">
-                        <li><strong>Planta eléctrica:</strong> entre 60 y 90 decibeles - equivalente a una conversación en voz alta o tráfico pesado</li>
-                        <li><strong>EcoFlow:</strong> cero ruido - funcionamiento completamente silencioso</li>
-                    </ul>
-                    
-                    <h4 class="text-xl font-bold mt-6 mb-3">⛽ Combustible</h4>
-                    <ul class="list-disc pl-6 mb-4">
-                        <li><strong>Planta:</strong> consume gasolina o ACPM, genera olores, manchas y requiere mantenimiento constante</li>
-                        <li><strong>EcoFlow:</strong> no usa combustible; recarga con corriente o panel solar</li>
-                    </ul>
-                    
-                    <h4 class="text-xl font-bold mt-6 mb-3">🎒 Portabilidad</h4>
-                    <ul class="list-disc pl-6 mb-4">
-                        <li><strong>Planta:</strong> pesadas, difíciles de transportar, requieren espacio dedicado</li>
-                        <li><strong>EcoFlow:</strong> compactas, con asa integrada, fáciles de llevar a cualquier lugar</li>
-                    </ul>
-                    
-                    <h4 class="text-xl font-bold mt-6 mb-3">⚙️ Mantenimiento</h4>
-                    <ul class="list-disc pl-6 mb-4">
-                        <li><strong>Planta:</strong> cambios de aceite, filtros, bujías y mantenimiento regular</li>
-                        <li><strong>EcoFlow:</strong> cero mantenimiento requerido</li>
-                    </ul>
-                    
-                    <h4 class="text-xl font-bold mt-6 mb-3">🌍 Impacto ambiental</h4>
-                    <ul class="list-disc pl-6 mb-4">
-                        <li><strong>Planta:</strong> emisiones de CO2 y contaminantes</li>
-                        <li><strong>EcoFlow:</strong> 100% limpio, especialmente con paneles solares</li>
-                    </ul>
-                    
-                    <p class="mt-6 font-semibold">La conclusión es clara: para uso doméstico, camping o respaldo de emergencia, las estaciones EcoFlow superan a las plantas tradicionales en casi todos los aspectos.</p>
-                `
-            },
-            2: {
-                title: "¿Para qué sirve una EcoFlow? 10 usos reales",
-                date: "14 de noviembre, 2025",
-                author: "Alianxa Group",
-                image: "/placeholder.svg?height=400&width=800",
-                content: `
-                    <h3 class="text-2xl font-bold mb-4">10 usos reales que facilitan tu vida</h3>
-                    <p class="mb-4">Una estación de energía EcoFlow no es solo una batería grande, es una solución versátil para múltiples situaciones:</p>
-                    
-                    <ol class="list-decimal pl-6 space-y-4">
-                        <li><strong>Respaldo doméstico:</strong> Mantén activos refrigerador, luces y dispositivos durante cortes de luz</li>
-                        <li><strong>Trabajo remoto:</strong> Continúa productivo con laptop, monitor y router funcionando</li>
-                        <li><strong>Camping y naturaleza:</strong> Iluminación, nevera portátil y carga de dispositivos sin conexión</li>
-                        <li><strong>Eventos al aire libre:</strong> Alimenta equipos de sonido, iluminación y proyectores</li>
-                        <li><strong>Emergencias médicas:</strong> Mantén funcionando equipos médicos como CPAP o nebulizadores</li>
-                        <li><strong>Food trucks:</strong> Energía limpia para electrodomésticos sin ruido ni humos</li>
-                        <li><strong>Fotografía y video:</strong> Carga rápida de baterías y alimentación de equipos en locaciones</li>
-                        <li><strong>Construcción:</strong> Herramientas eléctricas sin necesidad de generadores ruidosos</li>
-                        <li><strong>Vida en vehículos:</strong> Ideal para vanlife, alimenta todo tu hogar móvil</li>
-                        <li><strong>Ahorro energético:</strong> Carga con paneles solares durante el día, usa por la noche</li>
-                    </ol>
-                    
-                    <p class="mt-6 bg-blue-50 p-4 rounded-lg"><strong>💡 Consejo:</strong> Combina tu EcoFlow con paneles solares para energía completamente autónoma y renovable.</p>
-                `
-            },
-            3: {
-                title: "La evolución de la energía solar portátil",
-                date: "13 de noviembre, 2025",
-                author: "Alianxa Group",
-                image: "/placeholder.svg?height=400&width=800",
-                content: `
-                    <h3 class="text-2xl font-bold mb-4">De paneles rígidos a soluciones plegables</h3>
-                    <p class="mb-4">La tecnología solar ha avanzado exponencialmente en la última década, haciendo posible lo que antes parecía ciencia ficción.</p>
-                    
-                    <h4 class="text-xl font-bold mt-6 mb-3">Generación 1: Paneles tradicionales (2010-2015)</h4>
-                    <p class="mb-4">Grandes, pesados y con eficiencia del 12-15%. Principalmente para instalaciones fijas en techos.</p>
-                    
-                    <h4 class="text-xl font-bold mt-6 mb-3">Generación 2: Paneles semi-flexibles (2015-2020)</h4>
-                    <p class="mb-4">Introducción de células más delgadas, eficiencia del 18-20%, comenzaron a ser portátiles pero aún limitados.</p>
-                    
-                    <h4 class="text-xl font-bold mt-6 mb-3">Generación 3: Paneles plegables modernos (2020-Presente)</h4>
-                    <p class="mb-4">Eficiencia superior al 23%, diseños ultra-compactos, resistentes al agua y compatibles con estaciones de energía portátiles como EcoFlow.</p>
-                    
-                    <h4 class="text-xl font-bold mt-6 mb-3">El futuro: 2025 en adelante</h4>
-                    <ul class="list-disc pl-6 mb-4">
-                        <li>Paneles con eficiencia del 30%+</li>
-                        <li>Integración con inteligencia artificial para optimización</li>
-                        <li>Materiales más ligeros y duraderos</li>
-                        <li>Costos más accesibles para todos</li>
-                    </ul>
-                    
-                    <p class="mt-6 font-semibold">Hoy en día, puedes cargar completamente una estación EcoFlow River 2 Pro con solo 3-4 horas de sol directo. ¡Energía infinita y gratuita!</p>
-                `
-            },
-            4: {
-                title: "Sistemas de respaldo: protege tu hogar",
-                date: "12 de noviembre, 2025",
-                author: "Alianxa Group",
-                image: "/placeholder.svg?height=400&width=800",
-                content: `
-                    <h3 class="text-2xl font-bold mb-4">No más pánico durante apagones</h3>
-                    <p class="mb-4">Los cortes de electricidad no solo son inconvenientes, pueden causar pérdidas económicas y poner en riesgo tu seguridad. Un sistema de respaldo es esencial.</p>
-                    
-                    <h4 class="text-xl font-bold mt-6 mb-3">¿Qué proteger en tu hogar?</h4>
-                    <ol class="list-decimal pl-6 space-y-3 mb-4">
-                        <li><strong>Refrigerador y congelador:</strong> Evita perder alimentos perecederos (ahorro de cientos de dólares)</li>
-                        <li><strong>Sistemas de seguridad:</strong> Cámaras y alarmas siempre activas</li>
-                        <li><strong>Router e internet:</strong> Mantén conectividad para trabajo y comunicaciones</li>
-                        <li><strong>Iluminación básica:</strong> Seguridad y comodidad durante la noche</li>
-                        <li><strong>Equipos médicos:</strong> Crítico para personas con necesidades especiales</li>
-                    </ol>
-                    
-                    <h4 class="text-xl font-bold mt-6 mb-3">Cálculo de necesidades energéticas</h4>
-                    <p class="mb-2">Para un hogar promedio necesitas respaldo para:</p>
-                    <ul class="list-disc pl-6 mb-4">
-                        <li>Refrigerador: 150W</li>
-                        <li>Router + Modem: 20W</li>
-                        <li>Luces LED (5 focos): 50W</li>
-                        <li>Laptop + Cargador: 65W</li>
-                        <li><strong>Total: ~285W</strong></li>
-                    </ul>
-                    
-                    <p class="mb-4">Con una EcoFlow River 2 Pro (768Wh), tendrías aproximadamente 2-3 horas de autonomía para estos dispositivos esenciales.</p>
-                    
-                    <div class="bg-green-50 p-4 rounded-lg mt-6">
-                        <p class="font-semibold">💡 Tip profesional:</p>
-                        <p>Combina tu estación con paneles solares para extender indefinidamente tu autonomía durante cortes prolongados.</p>
-                    </div>
-                `
-            },
-            5: {
-                title: "Energía para tus aventuras al aire libre",
-                date: "11 de noviembre, 2025",
-                author: "Alianxa Group",
-                image: "/placeholder.svg?height=400&width=800",
-                content: `
-                    <h3 class="text-2xl font-bold mb-4">Desconéctate sin desconectarte</h3>
-                    <p class="mb-4">La era moderna del camping significa disfrutar de la naturaleza sin sacrificar las comodidades esenciales.</p>
-                    
-                    <h4 class="text-xl font-bold mt-6 mb-3">Esenciales para camping con energía</h4>
-                    <ul class="list-disc pl-6 space-y-3 mb-4">
-                        <li><strong>Iluminación LED:</strong> Lámparas y tiras LED para el campamento</li>
-                        <li><strong>Nevera portátil:</strong> Mantén alimentos y bebidas frescas por días</li>
-                        <li><strong>Carga de dispositivos:</strong> Teléfonos, cámaras, drones, tablets</li>
-                        <li><strong>Ventilador:</strong> Imprescindible en climas cálidos</li>
-                        <li><strong>Calentador eléctrico:</strong> Para noches frías en la montaña</li>
-                        <li><strong>Dispositivos médicos:</strong> Seguridad en áreas remotas</li>
-                    </ul>
-                    
-                    <h4 class="text-xl font-bold mt-6 mb-3">Plan de energía para 3 días de camping</h4>
-                    <div class="bg-gray-50 p-4 rounded-lg mb-4">
-                        <p class="font-semibold mb-2">Día 1:</p>
-                        <p>Llega con batería al 100% + Panel solar desplegado</p>
-                        <p class="font-semibold mb-2 mt-3">Día 2-3:</p>
-                        <p>Recarga diaria con 3-4 horas de sol = Autonomía ilimitada</p>
-                    </div>
-                    
-                    <h4 class="text-xl font-bold mt-6 mb-3">Beneficios vs generadores tradicionales</h4>
-                    <ul class="list-disc pl-6 mb-4">
-                        <li>✅ Silencioso - No molestarás a nadie en el campamento</li>
-                        <li>✅ Sin humos - Respeto al medio ambiente</li>
-                        <li>✅ Ligero - Fácil de transportar en cualquier vehículo</li>
-                        <li>✅ Permitido - Muchos parques prohíben generadores a gasolina</li>
-                        <li>✅ Sin mantenimiento - Olvídate del aceite y combustible</li>
-                    </ul>
-                    
-                    <p class="mt-6 bg-orange-50 p-4 rounded-lg"><strong>🏕️ Recuerda:</strong> Siempre verifica las regulaciones del lugar. Algunos parques naturales tienen restricciones sobre dispositivos eléctricos.</p>
-                `
-            },
-            6: {
-                title: "El futuro de la energía limpia y portátil",
-                date: "10 de noviembre, 2025",
-                author: "Alianxa Group",
-                image: "/placeholder.svg?height=400&width=800",
-                content: `
-                    <h3 class="text-2xl font-bold mb-4">Hacia un mundo 100% renovable</h3>
-                    <p class="mb-4">La transición energética no es solo una tendencia, es una necesidad urgente. Las soluciones portátiles están liderando el cambio.</p>
-                    
-                    <h4 class="text-xl font-bold mt-6 mb-3">Tendencias para 2025-2030</h4>
-                    
-                    <div class="space-y-4">
-                        <div class="bg-blue-50 p-4 rounded-lg">
-                            <h5 class="font-bold mb-2">1. Baterías de mayor densidad</h5>
-                            <p>Las nuevas baterías de estado sólido ofrecerán 2-3 veces más capacidad en el mismo tamaño. Imagina una EcoFlow del tamaño actual con 2000Wh.</p>
-                        </div>
-                        
-                        <div class="bg-green-50 p-4 rounded-lg">
-                            <h5 class="font-bold mb-2">2. Integración con IA</h5>
-                            <p>Sistemas inteligentes que aprenden tus patrones de consumo y optimizan automáticamente la distribución de energía.</p>
-                        </div>
-                        
-                        <div class="bg-yellow-50 p-4 rounded-lg">
-                            <h5 class="font-bold mb-2">3. Carga bidireccional de vehículos</h5>
-                            <p>Tu auto eléctrico se convertirá en una estación de energía móvil gigante, pudiendo alimentar tu casa durante días.</p>
-                        </div>
-                        
-                        <div class="bg-purple-50 p-4 rounded-lg">
-                            <h5 class="font-bold mb-2">4. Redes comunitarias de energía</h5>
-                            <p>Vecindarios compartiendo y distribuyendo energía solar entre sí, creando microrredes resilientes.</p>
-                        </div>
-                    </div>
-                    
-                    <h4 class="text-xl font-bold mt-6 mb-3">Impacto global</h4>
-                    <ul class="list-disc pl-6 mb-4">
-                        <li><strong>Reducción de CO2:</strong> Cada hogar con energía solar portátil evita ~2 toneladas de CO2 anuales</li>
-                        <li><strong>Independencia energética:</strong> Menos dependencia de redes centralizadas vulnerables</li>
-                        <li><strong>Acceso universal:</strong> Energía para comunidades remotas sin infraestructura</li>
-                        <li><strong>Ahorro económico:</strong> ROI de 3-5 años con los precios actuales</li>
-                    </ul>
-                    
-                    <div class="bg-teal-50 p-6 rounded-lg mt-6">
-                        <h5 class="font-bold text-lg mb-2">🌍 Tu contribución importa</h5>
-                        <p>Adoptar tecnología de energía limpia hoy no solo te beneficia a ti, sino que acelera la transición global hacia un futuro sostenible. Cada estación EcoFlow vendida es un generador a gasolina menos en el mundo.</p>
-                    </div>
-                `
-            }
-        };
-
-        function openModal(id) {
-            const data = blogData[id];
-            document.getElementById('modal-title').textContent = data.title;
-            document.getElementById('modal-date').textContent = data.date;
-            document.getElementById('modal-author').textContent = 'Por ' + data.author;
-            document.getElementById('modal-image').innerHTML = `<img src="${data.image}" alt="${data.title}" class="w-full h-auto">`;
-            document.getElementById('modal-content').innerHTML = data.content;
-            document.getElementById('modal').classList.add('active');
-            document.body.style.overflow = 'hidden';
-        }
-
-        function closeModal() {
-            document.getElementById('modal').classList.remove('active');
-            document.body.style.overflow = 'auto';
-        }
-
-        function closeModalOnBackdrop(event) {
-            if (event.target.id === 'modal') {
-                closeModal();
-            }
-        }
-
-        // Close modal with ESC key
-        document.addEventListener('keydown', function(event) {
-            if (event.key === 'Escape') {
-                closeModal();
-            }
-        });
-    </script>
+    <script src="/public/reviews2.js"></script>
 </body>
 </html>
